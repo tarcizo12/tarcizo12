@@ -1,9 +1,7 @@
 <h1> Olá! Me chamo Tarcizo </h1>
 
-* 👨‍💻 Estudante de <b>Ciências da Computação</b>
-* 🎓Universidade de Fortaleza (UNIFOR)
-* 👀 Para cada desafio, um aprendizado <b>aprendizado</b>
-* 👀 Desenvolvedor backend, fullstack nas horas vagas</b>
+* 👀 Para cada desafio, um <b>aprendizado</b>
+* 👀 Desenvolvedor fullstack nas horas vagas</b>
 
 <br>
 <br>
@@ -14,7 +12,7 @@
 
 <br>
 <br>
-<h3> ➡   Experiência em desenvolvimento com<h3>
+<h3> ➡ Experiência em desenvolvimento com<h3>
   
 <div style="display: inline_block">
   <img align="center" alt="React" height="90" width="100" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/react/react-original-wordmark.svg">
