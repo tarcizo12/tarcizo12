@@ -1,7 +1,7 @@
 <h1> Olá! Me chamo Tarcizo </h1>
 
-* 👀 Para cada desafio, um <b>aprendizado</b>
-* 👀 Desenvolvedor fullstack nas horas vagas</b>
+* Para cada desafio, um novo <b>aprendizado</b>
+* Arquiteto de software </b>
 
 <br>
 <br>
